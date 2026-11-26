@@ -1,0 +1,6 @@
+# Preserve bytes of source snapshots and the UTF-16 Inno template.
+* -text
+*.png binary
+*.ico binary
+*.ttf binary
+*.woff2 binary

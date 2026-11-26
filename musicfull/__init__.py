@@ -1,0 +1,1 @@
+"""MusicFull Bot."""

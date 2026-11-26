@@ -1,0 +1,2 @@
+APP_VERSION = '3.2.2'
+BUILD_ID = '2026.11.26-intro.1'

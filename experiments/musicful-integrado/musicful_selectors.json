@@ -1,0 +1,18 @@
+{
+  "validated": true,
+  "simple": "button.functional-tabs__button:text-is('Simple')",
+  "description": ".basic-form-description textarea.el-textarea__inner",
+  "instrumental": ".instrumental-switch input[role='switch']",
+  "instrumental_toggle": ".instrumental-switch",
+  "generate": "button.basic-form-submit",
+  "track": ".song-card[data-testid^='desktop-song-card-']",
+  "track_id_attribute": "data-testid",
+  "track_id_prefix": "desktop-song-card-",
+  "pending": ".song-card.is-pending",
+  "ready": ".download-trigger",
+  "duration": ".song-duration",
+  "track_prompt": ".song-style",
+  "download": ".download-trigger",
+  "download_format": ".song-download-item:visible",
+  "tracks_per_generation": 2
+}

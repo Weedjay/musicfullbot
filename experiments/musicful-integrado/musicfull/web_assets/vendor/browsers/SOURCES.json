@@ -1,0 +1,15 @@
+{
+  "notice": "Official vendor trademarks identify the selected installed browser. Original colors and shapes retained. No vendor affiliation is implied.",
+  "files": [
+    {
+      "file": "brave.svg",
+      "source": "https://brave.com/static-assets/images/brave-logo-sans-text.svg",
+      "sha256": "2530f80fdf2144b62f96953a81c6988c9c31a6cc7c9de72e069079485817cbe7"
+    },
+    {
+      "file": "chrome.svg",
+      "source": "https://www.google.com/chrome/static/images/chrome-logo-m100.svg",
+      "sha256": "1357dd965397a99cbc937ddd2345a9897d527f7229c8b0f2aeebac97680cc66d"
+    }
+  ]
+}

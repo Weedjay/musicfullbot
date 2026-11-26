@@ -1,0 +1,73 @@
+# Ambientes e dependências locais
+.venv*/
+venv/
+env/
+node_modules/
+site-packages/
+.tools/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Saídas geradas (installer/build contém fontes e permanece versionado)
+/build/
+/dist/
+build-output/
+.test-data/
+*.exe
+*.dll
+*.pyd
+*.zip
+*.rar
+*.7z
+*.tmp
+*.log
+*.jsonl
+
+# Dados, sessões e perfis; nunca publicar credenciais
+dados-teste/
+browser-profile/
+browser-profiles/
+webview-profile/
+ui-profile/
+user-data/
+logs/
+recovery/
+stopped_batches/
+songs/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+Cookies
+Local State
+Login Data
+Web Data
+settings.json
+library.json
+history.json
+history_receipts.json
+execution.json
+pending_generation.json
+library_packs.json
+credentials.json
+secrets.json
+.storage.lock
+*.mp3
+*.wav
+*.flac
+*.m4a
+
+# Arquivos pessoais de editores
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

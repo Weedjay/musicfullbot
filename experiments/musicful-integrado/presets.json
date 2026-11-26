@@ -1,0 +1,314 @@
+[
+  {
+    "id": "prompt-01",
+    "name": "Lo-Fi 70s Blues & Jazz",
+    "category": "Lo-Fi",
+    "styles": "lofi, lofi 70's, Lofi, calm, blues, jazz, lofi soul, soulful",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-02",
+    "name": "Lo-Fi Soul Synthwave",
+    "category": "Lo-Fi",
+    "styles": "Lo-fi, Lo-fi Soul, Souful, oldschool, 90's, soulful, synths, synthwave, waves, vaporwaves, synth",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-03",
+    "name": "Boom Bap Soul — Guitar & Sax",
+    "category": "Lo-Fi",
+    "styles": "Lo-fi, Lo-fi Soul, Souful, oldschool, boombap 90's, soulful, lo-fi, Soul, 120 seconds, Guitar, Saxophone",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-04",
+    "name": "Boom Bap Soul — Guitar",
+    "category": "Lo-Fi",
+    "styles": "Lo-fi, Lo-fi Soul, Souful, oldschool, boombap 90's, soulful, lo-fi, Soul, 120 seconds, Guitar",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-05",
+    "name": "Lo-Fi Jazz & Blues",
+    "category": "Lo-Fi",
+    "styles": "lofi, soulful, lofi 90's, soul, jazz, lo-fi jazz, blues, guitar, saxophone",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-06",
+    "name": "Study & Sleep",
+    "category": "Lo-Fi",
+    "styles": "Lofi beat, chill vibes, slow tempo, relaxing pads, soft piano, warm bass, perfect for study or sleep",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-07",
+    "name": "Lo-Fi Soul Retrosounds",
+    "category": "Lo-Fi",
+    "styles": "Lo-fi, Lo-fi Soul, Souful, oldschool, 90's, soulful, synths, synthwave, waves, vaporwaves, synth, soulful, retrosounds",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-08",
+    "name": "Sad Piano Breeze",
+    "category": "Lo-Fi",
+    "styles": "lofi, lofi song piano, lofi new school lofi breeze, lofi study, relaxing lofi piano chill, chill lofi piano sad beautiful",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-09",
+    "name": "Cozy Vinyl Night",
+    "category": "Lo-Fi",
+    "styles": "lofi chill beat, warm vinyl, soft piano, jazzy chords, dusty drums, relaxed tempo, nostalgic mood, cozy night vibe, instrumental",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-10",
+    "name": "Afrosoul Guitar",
+    "category": "Lo-Fi",
+    "styles": "soulful, soulful guitar, afrosoul, soulful rnb, lofi soulful, new jazz",
+    "tags": [],
+    "favorite": false
+  },
+  {
+    "id": "prompt-11",
+    "name": "Cozy Christmas Lo-Fi",
+    "category": "Natal",
+    "styles": "Lofi beat, warm holiday vibes, gentle bells, soft piano, cozy atmosphere, festive chords, relaxing for winter nights",
+    "tags": [
+      "lo-fi",
+      "relaxamento",
+      "inverno"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-12",
+    "name": "Christmas Theme Song",
+    "category": "Natal",
+    "styles": "Merry christmas song, theme song christmas, Christmas style, jingling bells, soft chimes, cozy melodies, sleigh sounds, warm and cheerful, playful holiday mood, perfect for Christmas nights and TikTok viral trends, holiday music, song for christmas and happy new year, santa's, santa's claus",
+    "tags": [
+      "natal",
+      "festivo",
+      "TikTok"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-13",
+    "name": "Christmas Ringtone",
+    "category": "Natal",
+    "styles": "Festive ringtone, Christmas style, jingling bells, soft chimes, cozy piano melodies, subtle sleigh sounds, warm and cheerful, short and looping, playful holiday mood, perfect for Christmas nights and TikTok viral trends.",
+    "tags": [
+      "toque",
+      "loop",
+      "TikTok"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-14",
+    "name": "Jingle Bells Lo-Fi",
+    "category": "Natal",
+    "styles": "Merry Christmas, bells, jingle bells, santa claus, lofi, lofi chill, christmas, holiday christmas",
+    "tags": [
+      "lo-fi",
+      "sinos"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-15",
+    "name": "Christmas Lo-Fi Soul 70s",
+    "category": "Natal",
+    "styles": "lofi, natal, Merry Christmas, bells, jingle bells, santa claus, lofi, lofi chill, chill beats christmas, lofi christmas, lofi song, lofi beat christmas, holiday music, lofi soul, lofi 70's, Lo-Fi",
+    "tags": [
+      "lo-fi",
+      "soul",
+      "anos 70"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-16",
+    "name": "New Year 2026 Ringtone",
+    "category": "Ano Novo",
+    "styles": "Celebration ringtone, New Year 2026 style, sparkling fireworks sounds, upbeat chimes, shimmering synths, festive countdown beeps, short and looping, energetic and joyful, perfect for New Year celebrations and TikTok viral sounds.",
+    "tags": [
+      "toque",
+      "loop",
+      "2026",
+      "TikTok"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-17",
+    "name": "Happy New Year Celebration",
+    "category": "Ano Novo",
+    "styles": "Ano Novo, Happy New Year, fireworks, celebration, champagne, countdown, party vibes, hopeful, energetic, festive",
+    "tags": [
+      "festa",
+      "contagem regressiva"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-18",
+    "name": "New Year Lo-Fi",
+    "category": "Ano Novo",
+    "styles": "lofi, Ano Novo, Happy New Year, countdown, fireworks, midnight vibes, party chill, lofi beats, lofi soul, chill beats new year, lofi new year, holiday vibes, relaxing new year, lo-fi 70's, chill vibes",
+    "tags": [
+      "lo-fi",
+      "chill",
+      "soul"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-19",
+    "name": "Spooky Lo-Fi",
+    "category": "Halloween",
+    "styles": "Lofi beat, spooky vibes, haunting bells, eerie pads, subtle whispers, mysterious melodies, perfect for Halloween nights",
+    "tags": [
+      "lo-fi",
+      "sinos",
+      "atmosfera"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-20",
+    "name": "Dark Magic & Flute",
+    "category": "Halloween",
+    "styles": "halloween, green, flute, dark, terror, night, bells, rhythme, harry potter, hogwarts, magics",
+    "tags": [
+      "fantasia",
+      "flauta",
+      "magia"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-21",
+    "name": "Horror TikTok",
+    "category": "Halloween",
+    "styles": "terror, songs, terror song, horror song, dark, halloween, viral song, tik tok",
+    "tags": [
+      "terror",
+      "TikTok"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-22",
+    "name": "Horror Movie & Hogwarts",
+    "category": "Halloween",
+    "styles": "Terror song, horror story, halloween, green, scary, dark, horror movie, harry potter, hogwarts, Halloween Ends, dead",
+    "tags": [
+      "terror",
+      "cinema",
+      "fantasia"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-23",
+    "name": "Romantic Lo-Fi Guitar",
+    "category": "Dia dos Namorados",
+    "styles": "Romantic lofi, soft guitar melodies, warm pads, gentle rhythms, sweet harmonies, perfect for candlelit moments and love stories.",
+    "tags": [
+      "lo-fi",
+      "guitarra",
+      "romance"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-24",
+    "name": "Valentine’s R&B",
+    "category": "Dia dos Namorados",
+    "styles": "R&B, Valentine's Day, soulful, romantic slow jam, smooth vocals, soft synths, deep bass, 90 BPM, 120 seconds",
+    "tags": [
+      "R&B",
+      "vocal",
+      "90 BPM"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-25",
+    "name": "Valentine’s Lo-Fi Soul",
+    "category": "Dia dos Namorados",
+    "styles": "Lofi Soul, Valentine's Day, chill romantic vibes, jazzy chords, soft drum loops, warm vinyl crackle, 65 BPM, 120 seconds",
+    "tags": [
+      "lo-fi",
+      "soul",
+      "65 BPM"
+    ],
+    "favorite": true,
+    "note": "NOTA 100"
+  },
+  {
+    "id": "prompt-26",
+    "name": "Cinematic Instrumental Love",
+    "category": "Dia dos Namorados",
+    "styles": "Instrumental Love Song, Valentine's Day, emotional strings, tender piano, cinematic, warm atmosphere, 70 BPM, 120 seconds",
+    "tags": [
+      "instrumental",
+      "piano",
+      "cordas",
+      "70 BPM"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-27",
+    "name": "Stranger Things Atmosphere",
+    "category": "Synthwave / Terror anos 80",
+    "styles": "1980s synth horror track, dark Stranger Things vibe, eerie synths, pulsing low bass, haunting pads, mysterious melodies, suspenseful tension, vintage drum machines, atmospheric textures, unsettling yet nostalgic, perfect for creepy TikTok clips or Halloween scenes.",
+    "tags": [
+      "synthwave",
+      "terror",
+      "anos 80",
+      "Halloween",
+      "TikTok"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-28",
+    "name": "Dark Piano Trap",
+    "category": "Trap",
+    "styles": "piano e minor dark, trap hard 171 bpm, piano trap 140 bpm, type beat lilbaby",
+    "tags": [
+      "futebol",
+      "NBA",
+      "NFL",
+      "vídeos esportivos"
+    ],
+    "favorite": false
+  },
+  {
+    "id": "prompt-29",
+    "name": "Racing Phonk",
+    "category": "Phonk",
+    "styles": "Phonk, heavy distorted bass, atmosphere, chopped and screwed vocals, Eletronic, trap",
+    "tags": [
+      "carros",
+      "corrida",
+      "automotivo",
+      "baixo distorcido"
+    ],
+    "favorite": false
+  }
+]

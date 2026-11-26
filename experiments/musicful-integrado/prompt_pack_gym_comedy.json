@@ -1,0 +1,3416 @@
+{
+  "id": "musicfull-gym-comedy-v1",
+  "max_characters": 170,
+  "name_role": "preset-label",
+  "categories": [
+    "GYM / Motivação",
+    "Funny / Comedy"
+  ],
+  "source_sha256": {
+    "prompts_200.json": "4b41113ba57a1bcc0ce20e9698057d3f5ac4fce5502ae99963ac4ef3316b1919",
+    "gym_motivation_100.txt": "c338c830f72fcd2f1a9d1a041b319e03338bcc245c1275d129fb3f1e3b8ad5b7",
+    "funny_comedy_meme_100.txt": "eba5904be22d516f9316e0bc30879ed77a6429310f4b0db5d9f223931b28d8b6"
+  },
+  "prompts": [
+    {
+      "id": "studio-GYM-001",
+      "source_id": "GYM-001",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 1,
+      "name": "Dark Trap Workout · 01",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Heavy dark gym trap with booming 808s, sharp hi-hats, and menacing synth brass, impact on beat one, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-002",
+      "source_id": "GYM-002",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 2,
+      "name": "Dark Trap Workout · 02",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Aggressive weightlifting trap with punchy kicks, sub bass, and distorted strings, instant bass hook, explosive drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-003",
+      "source_id": "GYM-003",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 3,
+      "name": "Dark Trap Workout · 03",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Dark training beat with metallic 808 slides, tight snare, and grim synth pulses, strong first two seconds, hard beat switch, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-004",
+      "source_id": "GYM-004",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 4,
+      "name": "Dark Trap Workout · 04",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Hard-hitting trap instrumental with low brass, rolling hi-hats, and gym intensity, immediate punch, huge lift-ready drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-005",
+      "source_id": "GYM-005",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 5,
+      "name": "Dark Trap Workout · 05",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Minimal savage trap with massive kick, gritty bass, and a hypnotic two-note hook, memorable dark riff, seamless loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-006",
+      "source_id": "GYM-006",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 6,
+      "name": "Dark Trap Workout · 06",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Underground workout trap with distorted low end, sharp claps, and eerie bells, impact on beat one, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-007",
+      "source_id": "GYM-007",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 7,
+      "name": "Dark Trap Workout · 07",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Intense lifting trap with heavy toms, layered 808, and cinematic stabs, instant bass hook, explosive drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-008",
+      "source_id": "GYM-008",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 8,
+      "name": "Dark Trap Workout · 08",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Raw gym trap with aggressive bass, dry snare, and relentless dark arpeggios, strong first two seconds, hard beat switch, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-009",
+      "source_id": "GYM-009",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 9,
+      "name": "Dark Trap Workout · 09",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Focused powerlifting beat with deep kick, sparse synth, and explosive bass hits, immediate punch, huge lift-ready drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-010",
+      "source_id": "GYM-010",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 10,
+      "name": "Dark Trap Workout · 10",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Dark athletic trap with pounding drums, distorted pads, and tight percussion, memorable dark riff, seamless loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-011",
+      "source_id": "GYM-011",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 11,
+      "name": "Dark Trap Workout · 11",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Heavy training trap with punchy 808s, ominous choir-like synth, and brass hits, impact on beat one, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-012",
+      "source_id": "GYM-012",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 12,
+      "name": "Dark Trap Workout · 12",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "No-nonsense workout trap with hard kick, gritty synth bass, and icy bells, instant bass hook, explosive drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-013",
+      "source_id": "GYM-013",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 13,
+      "name": "Dark Trap Workout · 13",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Dark drill-inspired gym instrumental with sliding sub bass and urgent percussion, strong first two seconds, hard beat switch, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-014",
+      "source_id": "GYM-014",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 14,
+      "name": "Dark Trap Workout · 14",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Gym beast mode trap with pounding sub, brass accents, and rapid hi-hat rolls, immediate punch, huge lift-ready drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-015",
+      "source_id": "GYM-015",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 15,
+      "name": "Dark Trap Workout · 15",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Slow brutal trap for heavy lifts, crushing 808 hits, and dramatic pauses, memorable dark riff, seamless loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-016",
+      "source_id": "GYM-016",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 16,
+      "name": "Dark Trap Workout · 16",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Relentless trap workout groove with hard claps and a menacing synth ostinato, impact on beat one, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-017",
+      "source_id": "GYM-017",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 17,
+      "name": "Dark Trap Workout · 17",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Cold trap training anthem with metallic percussion, deep bass, and sharp stabs, instant bass hook, explosive drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-018",
+      "source_id": "GYM-018",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 18,
+      "name": "Dark Trap Workout · 18",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Explosive gym trap with syncopated 808, marching snare, and tense synth strings, strong first two seconds, hard beat switch, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-019",
+      "source_id": "GYM-019",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 19,
+      "name": "Dark Trap Workout · 19",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Street workout instrumental with powerful trap drums and dark minor-key synths, immediate punch, huge lift-ready drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-020",
+      "source_id": "GYM-020",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 20,
+      "name": "Dark Trap Workout · 20",
+      "category": "GYM / Motivação",
+      "subcategory": "Dark Trap Workout",
+      "styles": "Determined gym trap with grumbling sub bass, hard rimshot, and bold brass hook, memorable dark riff, seamless loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-021",
+      "source_id": "GYM-021",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 21,
+      "name": "Hardstyle & EDM Energy · 01",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "High-energy gym hardstyle with pounding kick, euphoric synth hook, and fast build, hook on beat one, huge drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-022",
+      "source_id": "GYM-022",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 22,
+      "name": "Hardstyle & EDM Energy · 02",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Explosive workout EDM with festival bass, crisp drums, and a huge clean drop, instant high energy, loop-ready chorus, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-023",
+      "source_id": "GYM-023",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 23,
+      "name": "Hardstyle & EDM Energy · 03",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Hard dance training beat with distorted kicks and uplifting supersaw melody, short build, powerful early bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-024",
+      "source_id": "GYM-024",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 24,
+      "name": "Hardstyle & EDM Energy · 04",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Aggressive gym techno-rave with driving bass, sharp synth stabs, and hard drop, punchy intro, dramatic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-025",
+      "source_id": "GYM-025",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 25,
+      "name": "Hardstyle & EDM Energy · 05",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Fast-paced workout hardstyle with reverse bass and punchy trance leads, strong first seconds, driving 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-026",
+      "source_id": "GYM-026",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 26,
+      "name": "Hardstyle & EDM Energy · 06",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Euphoric lifting EDM with bright arpeggio, massive kick, and uplifting chords, hook on beat one, huge drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-027",
+      "source_id": "GYM-027",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 27,
+      "name": "Hardstyle & EDM Energy · 07",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Hard-hitting jumpstyle groove with bouncy distorted kick and catchy lead, instant high energy, loop-ready chorus, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-028",
+      "source_id": "GYM-028",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 28,
+      "name": "Hardstyle & EDM Energy · 08",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Relentless fitness EDM with pulsing bass, snare rolls, and energetic synth hook, short build, powerful early bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-029",
+      "source_id": "GYM-029",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 29,
+      "name": "Hardstyle & EDM Energy · 09",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Dark rave workout beat with acid-like synth lines and heavyweight kick, punchy intro, dramatic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-030",
+      "source_id": "GYM-030",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 30,
+      "name": "Hardstyle & EDM Energy · 10",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "High-intensity cardio hardstyle with rapid bass and explosive synth hits, strong first seconds, driving 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-031",
+      "source_id": "GYM-031",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 31,
+      "name": "Hardstyle & EDM Energy · 11",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Melodic gym dance anthem with emotional chords and a punchy festival drop, hook on beat one, huge drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-032",
+      "source_id": "GYM-032",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 32,
+      "name": "Hardstyle & EDM Energy · 12",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Fast hard dance instrumental with stomping bass and sharp gated synths, instant high energy, loop-ready chorus, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-033",
+      "source_id": "GYM-033",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 33,
+      "name": "Hardstyle & EDM Energy · 13",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Neon gym EDM with pumping sidechain synths and a memorable three-note riff, short build, powerful early bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-034",
+      "source_id": "GYM-034",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 34,
+      "name": "Hardstyle & EDM Energy · 14",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Stadium workout dance with huge drums and short trance lead motif, punchy intro, dramatic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-035",
+      "source_id": "GYM-035",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 35,
+      "name": "Hardstyle & EDM Energy · 15",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Rapid-fire fitness rave beat with distorted low kick and siren-like synth, strong first seconds, driving 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-036",
+      "source_id": "GYM-036",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 36,
+      "name": "Hardstyle & EDM Energy · 16",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Hardstyle power session with rolling kick, bold brass synth, and short breaks, hook on beat one, huge drop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-037",
+      "source_id": "GYM-037",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 37,
+      "name": "Hardstyle & EDM Energy · 17",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Dark electro workout track with chunky bass, sharp claps, and massive drop, instant high energy, loop-ready chorus, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-038",
+      "source_id": "GYM-038",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 38,
+      "name": "Hardstyle & EDM Energy · 18",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Upbeat training EDM with syncopated synth bass and explosive drum fills, short build, powerful early bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-039",
+      "source_id": "GYM-039",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 39,
+      "name": "Hardstyle & EDM Energy · 19",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Energetic kick-driven dance track with gritty leads and punchy hook, punchy intro, dramatic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-040",
+      "source_id": "GYM-040",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 40,
+      "name": "Hardstyle & EDM Energy · 20",
+      "category": "GYM / Motivação",
+      "subcategory": "Hardstyle & EDM Energy",
+      "styles": "Intense electronic workout anthem with gated pads and heavy four-on-floor kick, strong first seconds, driving 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-041",
+      "source_id": "GYM-041",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 41,
+      "name": "Epic Cinematic Motivation · 01",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Epic gym score with heroic strings, thunderous percussion, and trap drums, instant heroic motif, massive early impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-042",
+      "source_id": "GYM-042",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 42,
+      "name": "Epic Cinematic Motivation · 02",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Cinematic comeback anthem with emotional piano, rising brass, and hard-hitting drums, emotional hook, triumphant shift at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-043",
+      "source_id": "GYM-043",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 43,
+      "name": "Epic Cinematic Motivation · 03",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Triumphant training instrumental with bold horns, driving toms, and soaring strings, strong opening hit, rising 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-044",
+      "source_id": "GYM-044",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 44,
+      "name": "Epic Cinematic Motivation · 04",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Underdog victory music with pulsing piano, orchestral builds, and huge drum hits, short tension build, explosive payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-045",
+      "source_id": "GYM-045",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 45,
+      "name": "Epic Cinematic Motivation · 05",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Powerful gym trailer beat with staccato strings, low brass, and deep cinematic bass, memorable opening theme, victory climax, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-046",
+      "source_id": "GYM-046",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 46,
+      "name": "Epic Cinematic Motivation · 06",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Heroic transformation soundtrack with arpeggiated piano and explosive percussion, instant heroic motif, massive early impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-047",
+      "source_id": "GYM-047",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 47,
+      "name": "Epic Cinematic Motivation · 07",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Intense cinematic workout with suspense strings and a victorious brass hook, emotional hook, triumphant shift at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-048",
+      "source_id": "GYM-048",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 48,
+      "name": "Epic Cinematic Motivation · 08",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Determined runner anthem with rhythmic strings, warm piano, and strong drums, strong opening hit, rising 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-049",
+      "source_id": "GYM-049",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 49,
+      "name": "Epic Cinematic Motivation · 09",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Epic sports montage music with marching drums and a bold orchestral drop, short tension build, explosive payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-050",
+      "source_id": "GYM-050",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 50,
+      "name": "Epic Cinematic Motivation · 10",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Motivational gym instrumental with hopeful piano turning into massive trap drums, memorable opening theme, victory climax, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-051",
+      "source_id": "GYM-051",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 51,
+      "name": "Epic Cinematic Motivation · 11",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Cinematic personal-record cue with bold brass chords and heartbeat-like kick, instant heroic motif, massive early impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-052",
+      "source_id": "GYM-052",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 52,
+      "name": "Epic Cinematic Motivation · 12",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Rising-from-defeat gym soundtrack with strings, deep synth, and heroic hits, emotional hook, triumphant shift at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-053",
+      "source_id": "GYM-053",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 53,
+      "name": "Epic Cinematic Motivation · 13",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Sweeping training theme with powerful string ostinato and stadium-scale drums, strong opening hit, rising 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-054",
+      "source_id": "GYM-054",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 54,
+      "name": "Epic Cinematic Motivation · 14",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Emotional comeback score with tender piano intro and forceful orchestral beat, short tension build, explosive payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-055",
+      "source_id": "GYM-055",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 55,
+      "name": "Epic Cinematic Motivation · 15",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Monumental gym motivation with huge taiko-style drums and soaring synth strings, memorable opening theme, victory climax, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-056",
+      "source_id": "GYM-056",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 56,
+      "name": "Epic Cinematic Motivation · 16",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Heroic boxing montage music with driving brass rhythms and cinematic impacts, instant heroic motif, massive early impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-057",
+      "source_id": "GYM-057",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 57,
+      "name": "Epic Cinematic Motivation · 17",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Inspirational sports trailer with pulsing synth, strings, and punchy percussion, emotional hook, triumphant shift at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-058",
+      "source_id": "GYM-058",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 58,
+      "name": "Epic Cinematic Motivation · 18",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Epic last-rep instrumental with rising orchestral tension and a huge bass drop, strong opening hit, rising 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-059",
+      "source_id": "GYM-059",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 59,
+      "name": "Epic Cinematic Motivation · 19",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Victory transformation beat with warm piano, dramatic strings, and hard kick, short tension build, explosive payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-060",
+      "source_id": "GYM-060",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 60,
+      "name": "Epic Cinematic Motivation · 20",
+      "category": "GYM / Motivação",
+      "subcategory": "Epic Cinematic Motivation",
+      "styles": "Cinematic discipline theme with steady low strings, bold horns, and heavy drums, memorable opening theme, victory climax, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-061",
+      "source_id": "GYM-061",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 61,
+      "name": "Industrial Techno & Drum and Bass · 01",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Industrial gym techno with pounding four-on-floor kick and gritty machine bass, instant rhythmic hook, tight 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-062",
+      "source_id": "GYM-062",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 62,
+      "name": "Industrial Techno & Drum and Bass · 02",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Fast drum and bass workout with rolling breaks, deep sub, and tense synth stabs, big first kick, brutal switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-063",
+      "source_id": "GYM-063",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 63,
+      "name": "Industrial Techno & Drum and Bass · 03",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Warehouse training techno with metallic percussion and hypnotic distorted bass, immediate groove, hard syncopated drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-064",
+      "source_id": "GYM-064",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 64,
+      "name": "Industrial Techno & Drum and Bass · 04",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Dark gym DnB with aggressive reese bass, tight breaks, and sharp synth riff, short dark intro, powerful bass impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-065",
+      "source_id": "GYM-065",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 65,
+      "name": "Industrial Techno & Drum and Bass · 05",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Relentless 140 BPM workout techno with punchy kick and mechanical pulses, memorable bass hook, loop-ready ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-066",
+      "source_id": "GYM-066",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 66,
+      "name": "Industrial Techno & Drum and Bass · 06",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Intense jump-up drum and bass with growling low end and crisp snare hits, instant rhythmic hook, tight 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-067",
+      "source_id": "GYM-067",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 67,
+      "name": "Industrial Techno & Drum and Bass · 07",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Hard industrial workout beat with metallic clangs, driving kick, and bass pulses, big first kick, brutal switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-068",
+      "source_id": "GYM-068",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 68,
+      "name": "Industrial Techno & Drum and Bass · 08",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Cyberpunk gym techno with acid synth hooks, heavy kick, and sinister pads, immediate groove, hard syncopated drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-069",
+      "source_id": "GYM-069",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 69,
+      "name": "Industrial Techno & Drum and Bass · 09",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "High-speed training DnB with fast breakbeats and a memorable bass riff, short dark intro, powerful bass impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-070",
+      "source_id": "GYM-070",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 70,
+      "name": "Industrial Techno & Drum and Bass · 10",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Minimal dark techno for lifting with stomping bass and ticking hats, memorable bass hook, loop-ready ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-071",
+      "source_id": "GYM-071",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 71,
+      "name": "Industrial Techno & Drum and Bass · 11",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Machine-like fitness beat with sharp percussion and distorted synth drone, instant rhythmic hook, tight 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-072",
+      "source_id": "GYM-072",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 72,
+      "name": "Industrial Techno & Drum and Bass · 12",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Rapid DnB cardio track with punchy drums, sub pressure, and rolling fills, big first kick, brutal switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-073",
+      "source_id": "GYM-073",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 73,
+      "name": "Industrial Techno & Drum and Bass · 13",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Rave-inspired industrial gym beat with harsh stabs and powerful kick, immediate groove, hard syncopated drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-074",
+      "source_id": "GYM-074",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 74,
+      "name": "Industrial Techno & Drum and Bass · 14",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Futuristic athletic techno with tight groove, deep bass, and rising tension, short dark intro, powerful bass impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-075",
+      "source_id": "GYM-075",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 75,
+      "name": "Industrial Techno & Drum and Bass · 15",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Shadowy warehouse beat with percussive synth loop and heavyweight drums, memorable bass hook, loop-ready ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-076",
+      "source_id": "GYM-076",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 76,
+      "name": "Industrial Techno & Drum and Bass · 16",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Heavy neuro DnB workout with gritty bass modulation and sharp snare, instant rhythmic hook, tight 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-077",
+      "source_id": "GYM-077",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 77,
+      "name": "Industrial Techno & Drum and Bass · 17",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Fast hypnotic gym techno with rhythmic acid line and pumping kick, big first kick, brutal switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-078",
+      "source_id": "GYM-078",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 78,
+      "name": "Industrial Techno & Drum and Bass · 18",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Aggressive cyber workout groove with metallic synth and energetic breaks, immediate groove, hard syncopated drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-079",
+      "source_id": "GYM-079",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 79,
+      "name": "Industrial Techno & Drum and Bass · 19",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Breakbeat gym anthem with deep reese bass and commanding drum fills, short dark intro, powerful bass impact, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-080",
+      "source_id": "GYM-080",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 80,
+      "name": "Industrial Techno & Drum and Bass · 20",
+      "category": "GYM / Motivação",
+      "subcategory": "Industrial Techno & Drum and Bass",
+      "styles": "Peak-time training techno with dark arpeggios and relentless driving drums, memorable bass hook, loop-ready ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-081",
+      "source_id": "GYM-081",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 81,
+      "name": "Rock, Hip-Hop & Sports Energy · 01",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Aggressive gym rock with chunky guitars, punchy drums, and a huge instrumental riff, catchy opening riff, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-082",
+      "source_id": "GYM-082",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 82,
+      "name": "Rock, Hip-Hop & Sports Energy · 02",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Workout rap-rock instrumental with heavy guitar stabs and trap-style drums, hard first beat, explosive switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-083",
+      "source_id": "GYM-083",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 83,
+      "name": "Rock, Hip-Hop & Sports Energy · 03",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Fast skate-punk training music with tight distorted guitars and driving bass, immediate energy, bold highlight drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-084",
+      "source_id": "GYM-084",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 84,
+      "name": "Rock, Hip-Hop & Sports Energy · 04",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Epic boxing beat with hard hip-hop drums, brass punches, and heavy bass, short memorable hook, stadium-style hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-085",
+      "source_id": "GYM-085",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 85,
+      "name": "Rock, Hip-Hop & Sports Energy · 05",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Motivational hip-hop workout with triumphant horns and punchy boom bap drums, impactful opening, punchy loop ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-086",
+      "source_id": "GYM-086",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 86,
+      "name": "Rock, Hip-Hop & Sports Energy · 06",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Heavy alternative rock fitness track with thick bass and powerful snare, catchy opening riff, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-087",
+      "source_id": "GYM-087",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 87,
+      "name": "Rock, Hip-Hop & Sports Energy · 07",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Energetic basketball highlight beat with bouncy hip-hop drums and brass stabs, hard first beat, explosive switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-088",
+      "source_id": "GYM-088",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 88,
+      "name": "Rock, Hip-Hop & Sports Energy · 08",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Guitar-driven training anthem with stadium toms and hard rock chorus riff, immediate energy, bold highlight drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-089",
+      "source_id": "GYM-089",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 89,
+      "name": "Rock, Hip-Hop & Sports Energy · 09",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Powerful running beat with rhythmic electric guitar and syncopated drums, short memorable hook, stadium-style hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-090",
+      "source_id": "GYM-090",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 90,
+      "name": "Rock, Hip-Hop & Sports Energy · 10",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Instrumental nu-metal workout with down-tuned riffs and pounding drum groove, impactful opening, punchy loop ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-091",
+      "source_id": "GYM-091",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 91,
+      "name": "Rock, Hip-Hop & Sports Energy · 11",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Athletic drill session with punchy hip-hop beat and bright synth motif, catchy opening riff, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-092",
+      "source_id": "GYM-092",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 92,
+      "name": "Rock, Hip-Hop & Sports Energy · 12",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Hard gym funk-rock with slapping bass, crisp drums, and aggressive wah guitar, hard first beat, explosive switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-093",
+      "source_id": "GYM-093",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 93,
+      "name": "Rock, Hip-Hop & Sports Energy · 13",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Martial arts training music with taiko-inspired drums and electric guitar, immediate energy, bold highlight drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-094",
+      "source_id": "GYM-094",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 94,
+      "name": "Rock, Hip-Hop & Sports Energy · 14",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Powerlifting rock-trap fusion with crunchy guitar, 808 sub, and huge snares, short memorable hook, stadium-style hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-095",
+      "source_id": "GYM-095",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 95,
+      "name": "Rock, Hip-Hop & Sports Energy · 15",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Sports highlight hip-hop with sharp strings, punchy kicks, and winning brass, impactful opening, punchy loop ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-096",
+      "source_id": "GYM-096",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 96,
+      "name": "Rock, Hip-Hop & Sports Energy · 16",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Explosive fitness rock with driving palm-muted guitar and tight drums, catchy opening riff, clean 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-097",
+      "source_id": "GYM-097",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 97,
+      "name": "Rock, Hip-Hop & Sports Energy · 17",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "High-adrenaline boxing groove with deep bass, gritty guitar, and brass hits, hard first beat, explosive switch at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-098",
+      "source_id": "GYM-098",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 98,
+      "name": "Rock, Hip-Hop & Sports Energy · 18",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Arena-ready training anthem with big rock drums and catchy synth lead, immediate energy, bold highlight drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-099",
+      "source_id": "GYM-099",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 99,
+      "name": "Rock, Hip-Hop & Sports Energy · 19",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Urban calisthenics instrumental with funky guitar and hard hip-hop drums, short memorable hook, stadium-style hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-GYM-100",
+      "source_id": "GYM-100",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 100,
+      "name": "Rock, Hip-Hop & Sports Energy · 20",
+      "category": "GYM / Motivação",
+      "subcategory": "Rock, Hip-Hop & Sports Energy",
+      "styles": "Determined sprint workout with fast guitar riff, strong kick, and bold bass, impactful opening, punchy loop ending, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "gym",
+        "workout",
+        "fitness"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-001",
+      "source_id": "FUN-001",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 1,
+      "name": "Cartoon & Slapstick · 01",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Bouncy cartoon jazz with plucked strings, tuba hops, and a silly cymbal crash, instant comic hook, seamless 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-002",
+      "source_id": "FUN-002",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 2,
+      "name": "Cartoon & Slapstick · 02",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Playful xylophone melody, rubber bass, chirpy woodwinds, and goofy drum fills, funny first beat, surprise stop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-003",
+      "source_id": "FUN-003",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 3,
+      "name": "Cartoon & Slapstick · 03",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Wacky brass band with trombone slides, snare rolls, and bouncy circus rhythm, quick playful intro, punchline drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-004",
+      "source_id": "FUN-004",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 4,
+      "name": "Cartoon & Slapstick · 04",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Fast pizzicato strings, boing percussion, and playful chase-scene drums, short call-and-response melody, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-005",
+      "source_id": "FUN-005",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 5,
+      "name": "Cartoon & Slapstick · 05",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Clumsy ragtime piano, toy trumpet, and a comic offbeat bassline, immediate bounce, comic twist after 6s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-006",
+      "source_id": "FUN-006",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 6,
+      "name": "Cartoon & Slapstick · 06",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Bubbly marimba riffs, kazoo-like synth, and a punchy cartoon snare, instant comic hook, seamless 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-007",
+      "source_id": "FUN-007",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 7,
+      "name": "Cartoon & Slapstick · 07",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Cheerful ukulele strums, toy piano, and an exaggerated comedic drum fill, funny first beat, surprise stop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-008",
+      "source_id": "FUN-008",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 8,
+      "name": "Cartoon & Slapstick · 08",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Silly bass clarinet groove, pizzicato violin, and short brass stabs, quick playful intro, punchline drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-009",
+      "source_id": "FUN-009",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 9,
+      "name": "Cartoon & Slapstick · 09",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Vintage silent-film piano chase, busy left hand, and slapstick accents, short call-and-response melody, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-010",
+      "source_id": "FUN-010",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 10,
+      "name": "Cartoon & Slapstick · 10",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Springy synth plucks, walking tuba bass, and goofy handclaps, immediate bounce, comic twist after 6s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-011",
+      "source_id": "FUN-011",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 11,
+      "name": "Cartoon & Slapstick · 11",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Cartoon kitchen chaos with clinking percussion, bouncy flute, and toy piano, instant comic hook, seamless 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-012",
+      "source_id": "FUN-012",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 12,
+      "name": "Cartoon & Slapstick · 12",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Poking marimba notes, plucked cello, and a playful stop-start beat, funny first beat, surprise stop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-013",
+      "source_id": "FUN-013",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 13,
+      "name": "Cartoon & Slapstick · 13",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Comic spy-jazz with muted trumpet, sneaky bass, and sudden brass hits, quick playful intro, punchline drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-014",
+      "source_id": "FUN-014",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 14,
+      "name": "Cartoon & Slapstick · 14",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Loopy honky-tonk piano, comical banjo, and wobbling upright bass, short call-and-response melody, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-015",
+      "source_id": "FUN-015",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 15,
+      "name": "Cartoon & Slapstick · 15",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Whimsical accordion, plucked violin, and ridiculous little snare rolls, immediate bounce, comic twist after 6s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-016",
+      "source_id": "FUN-016",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 16,
+      "name": "Cartoon & Slapstick · 16",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Bright celesta, bubbly bass, pizzicato strings, and light comic bells, instant comic hook, seamless 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-017",
+      "source_id": "FUN-017",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 17,
+      "name": "Cartoon & Slapstick · 17",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Marching toy drums, squeaky synth lead, and exaggerated bass hops, funny first beat, surprise stop at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-018",
+      "source_id": "FUN-018",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 18,
+      "name": "Cartoon & Slapstick · 18",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Cartoon disco groove with funky clavinet, boing synths, and silly brass, quick playful intro, punchline drum hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-019",
+      "source_id": "FUN-019",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 19,
+      "name": "Cartoon & Slapstick · 19",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Skippy clarinet melody, plucked double bass, and comic cymbal splashes, short call-and-response melody, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-020",
+      "source_id": "FUN-020",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 20,
+      "name": "Cartoon & Slapstick · 20",
+      "category": "Funny / Comedy",
+      "subcategory": "Cartoon & Slapstick",
+      "styles": "Old-school cartoon orchestra with woodwind runs, tuba bumps, and drum pops, immediate bounce, comic twist after 6s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-021",
+      "source_id": "FUN-021",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 21,
+      "name": "Awkward Reactions & Fails · 01",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Cringe comedy cue with lonely recorder notes, dry bass plucks, and awkward pauses, awkward first note, funny pause, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-022",
+      "source_id": "FUN-022",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 22,
+      "name": "Awkward Reactions & Fails · 02",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Tiny elevator-music groove, bland electric piano, and an unexpected horn stab, tiny sting at start, silence before payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-023",
+      "source_id": "FUN-023",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 23,
+      "name": "Awkward Reactions & Fails · 03",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Embarrassed sitcom vibe with muted trumpet, hesitant bass, and rim clicks, quick cringe hook, comic drop at 7s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-024",
+      "source_id": "FUN-024",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 24,
+      "name": "Awkward Reactions & Fails · 04",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Painfully awkward piano waltz with distant bells and dry brush drums, dry punchline hit, short looping groove, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-025",
+      "source_id": "FUN-025",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 25,
+      "name": "Awkward Reactions & Fails · 05",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "A funny failed-reveal cue with a descending trombone and tiny snare taps, subtle intro, exaggerated fail sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-026",
+      "source_id": "FUN-026",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 26,
+      "name": "Awkward Reactions & Fails · 06",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Nervous waiting-room jazz, shy vibraphone, and a sudden comic silence, awkward first note, funny pause, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-027",
+      "source_id": "FUN-027",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 27,
+      "name": "Awkward Reactions & Fails · 07",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Silly dramatic overreaction with miniature strings and an abrupt bass hit, tiny sting at start, silence before payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-028",
+      "source_id": "FUN-028",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 28,
+      "name": "Awkward Reactions & Fails · 08",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Deadpan comedy groove with one-note synth bass, woodblock, and wrong-note piano, quick cringe hook, comic drop at 7s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-029",
+      "source_id": "FUN-029",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 29,
+      "name": "Awkward Reactions & Fails · 09",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "A sarcastic victory fanfare on cheap brass, followed by a clumsy piano run, dry punchline hit, short looping groove, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-030",
+      "source_id": "FUN-030",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 30,
+      "name": "Awkward Reactions & Fails · 10",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Comically sad recorder melody, tiny ukulele, and awkward bass plunks, subtle intro, exaggerated fail sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-031",
+      "source_id": "FUN-031",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 31,
+      "name": "Awkward Reactions & Fails · 11",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Bumbling interview music with elevator keys, dry claps, and hesitant flute, awkward first note, funny pause, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-032",
+      "source_id": "FUN-032",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 32,
+      "name": "Awkward Reactions & Fails · 12",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Dramatic mistake cue with fake orchestral buildup and tiny kazoo-like payoff, tiny sting at start, silence before payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-033",
+      "source_id": "FUN-033",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 33,
+      "name": "Awkward Reactions & Fails · 13",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "A goofy facepalm beat with sparse marimba, muted bass, and short drum pops, quick cringe hook, comic drop at 7s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-034",
+      "source_id": "FUN-034",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 34,
+      "name": "Awkward Reactions & Fails · 14",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Uncomfortable first-date background with cheap lounge keys and comic rests, dry punchline hit, short looping groove, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-035",
+      "source_id": "FUN-035",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 35,
+      "name": "Awkward Reactions & Fails · 15",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Minimal awkward silence music with ticking hi-hat and random piano stabs, subtle intro, exaggerated fail sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-036",
+      "source_id": "FUN-036",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 36,
+      "name": "Awkward Reactions & Fails · 16",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Comically disappointing reveal with sliding trombone and falling xylophone, awkward first note, funny pause, loop-ready, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-037",
+      "source_id": "FUN-037",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 37,
+      "name": "Awkward Reactions & Fails · 17",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Bland corporate jazz turning into a goofy wah-wah guitar riff, tiny sting at start, silence before payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-038",
+      "source_id": "FUN-038",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 38,
+      "name": "Awkward Reactions & Fails · 18",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "A short sad-comedy motif with toy piano, droopy clarinet, and dry percussion, quick cringe hook, comic drop at 7s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-039",
+      "source_id": "FUN-039",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 39,
+      "name": "Awkward Reactions & Fails · 19",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "Subtle cringe groove with pizzicato cello and off-key organ flourishes, dry punchline hit, short looping groove, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-040",
+      "source_id": "FUN-040",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 40,
+      "name": "Awkward Reactions & Fails · 20",
+      "category": "Funny / Comedy",
+      "subcategory": "Awkward Reactions & Fails",
+      "styles": "A ridiculous slow clap rhythm with cheap strings and comically weak brass, subtle intro, exaggerated fail sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-041",
+      "source_id": "FUN-041",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 41,
+      "name": "Sneaky Pranks & Plot Twists · 01",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Tiptoe prank music with pizzicato strings, muted bass, and light ticking drums, sneaky hook in first second, reveal hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-042",
+      "source_id": "FUN-042",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 42,
+      "name": "Sneaky Pranks & Plot Twists · 02",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Sneaky detective jazz with brushed snare, upright bass, and muted trumpet, tension rises, playful twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-043",
+      "source_id": "FUN-043",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 43,
+      "name": "Sneaky Pranks & Plot Twists · 03",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Mischief cue with stealthy marimba, plucked violin, and quick stop-start beats, quick tiptoe hook, short surprise stop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-044",
+      "source_id": "FUN-044",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 44,
+      "name": "Sneaky Pranks & Plot Twists · 04",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Playful heist groove with funk bass, finger snaps, and cartoon suspense chords, suspenseful groove, comic final sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-045",
+      "source_id": "FUN-045",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 45,
+      "name": "Sneaky Pranks & Plot Twists · 05",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Creeping bass clarinet, tiny bells, and a sudden surprise brass hit, stealthy intro, sudden silly bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-046",
+      "source_id": "FUN-046",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 46,
+      "name": "Sneaky Pranks & Plot Twists · 06",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Comical secret-plan music with spy guitar, hand percussion, and twitchy keys, sneaky hook in first second, reveal hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-047",
+      "source_id": "FUN-047",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 47,
+      "name": "Sneaky Pranks & Plot Twists · 07",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Naughty cat stealth theme with plucked cello, toy piano, and light drum clicks, tension rises, playful twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-048",
+      "source_id": "FUN-048",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 48,
+      "name": "Sneaky Pranks & Plot Twists · 08",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Suspiciously cheerful elevator groove hiding eerie pizzicato strings, quick tiptoe hook, short surprise stop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-049",
+      "source_id": "FUN-049",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 49,
+      "name": "Sneaky Pranks & Plot Twists · 09",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Whispery synth pulses, ticking percussion, and a cheeky prank reveal sting, suspenseful groove, comic final sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-050",
+      "source_id": "FUN-050",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 50,
+      "name": "Sneaky Pranks & Plot Twists · 10",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Silly detective chase with fast woodwinds, shuffling snare, and bass hops, stealthy intro, sudden silly bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-051",
+      "source_id": "FUN-051",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 51,
+      "name": "Sneaky Pranks & Plot Twists · 11",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Cartoon villain theme with low tuba, sneaky flute, and a playful twist, sneaky hook in first second, reveal hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-052",
+      "source_id": "FUN-052",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 52,
+      "name": "Sneaky Pranks & Plot Twists · 12",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Prank setup music with muted guitar plucks and sudden dramatic drum stops, tension rises, playful twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-053",
+      "source_id": "FUN-053",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 53,
+      "name": "Sneaky Pranks & Plot Twists · 13",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Secret-agent comedy with spy organ, funky wah guitar, and dry rimshots, quick tiptoe hook, short surprise stop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-054",
+      "source_id": "FUN-054",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 54,
+      "name": "Sneaky Pranks & Plot Twists · 14",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Goofy mystery beat with mallet notes, soft bass, and comic tension stabs, suspenseful groove, comic final sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-055",
+      "source_id": "FUN-055",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 55,
+      "name": "Sneaky Pranks & Plot Twists · 15",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "A tiny stealth mission cue with pizzicato strings and clacking woodblocks, stealthy intro, sudden silly bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-056",
+      "source_id": "FUN-056",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 56,
+      "name": "Sneaky Pranks & Plot Twists · 16",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Mischievous playground groove with bouncing bass and suspicious whistles, sneaky hook in first second, reveal hit, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-057",
+      "source_id": "FUN-057",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 57,
+      "name": "Sneaky Pranks & Plot Twists · 17",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Funny suspense waltz with ticking piano, plucked bass, and odd accents, tension rises, playful twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-058",
+      "source_id": "FUN-058",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 58,
+      "name": "Sneaky Pranks & Plot Twists · 18",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Sneaky kitchen raid cue with tiptoe marimba and playful percussion, quick tiptoe hook, short surprise stop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-059",
+      "source_id": "FUN-059",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 59,
+      "name": "Sneaky Pranks & Plot Twists · 19",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Comedy plot twist with gentle music-box notes and a sudden funky bassline, suspenseful groove, comic final sting, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-060",
+      "source_id": "FUN-060",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 60,
+      "name": "Sneaky Pranks & Plot Twists · 20",
+      "category": "Funny / Comedy",
+      "subcategory": "Sneaky Pranks & Plot Twists",
+      "styles": "Bumbling detective theme with sax honks, dry drum groove, and spy bass, stealthy intro, sudden silly bass drop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-061",
+      "source_id": "FUN-061",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 61,
+      "name": "Cute Pets & Wholesome Humor · 01",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Adorable puppy comedy with ukulele, soft marimba, and bouncy handclaps, instant cute melody, smooth 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-062",
+      "source_id": "FUN-062",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 62,
+      "name": "Cute Pets & Wholesome Humor · 02",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Clumsy kitten soundtrack with toy piano, pizzicato strings, and tiny bells, happy hook from beat one, playful break, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-063",
+      "source_id": "FUN-063",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 63,
+      "name": "Cute Pets & Wholesome Humor · 03",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Wholesome pet blooper vibe with bright glockenspiel and playful bass, tiny surprise hit, cheerful repeating riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-064",
+      "source_id": "FUN-064",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 64,
+      "name": "Cute Pets & Wholesome Humor · 04",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Funny baby steps music with gentle xylophone, taps, and sweet piano, bouncy opening, cute twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-065",
+      "source_id": "FUN-065",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 65,
+      "name": "Cute Pets & Wholesome Humor · 05",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Bubbly little hamster chase with plucked strings and cheerful flute, sweet hook, gentle comic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-066",
+      "source_id": "FUN-066",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 66,
+      "name": "Cute Pets & Wholesome Humor · 06",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Goofy animal dance with light funk guitar, shaker, and happy brass pops, instant cute melody, smooth 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-067",
+      "source_id": "FUN-067",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 67,
+      "name": "Cute Pets & Wholesome Humor · 07",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Cheeky puppy zoomies beat with quick marimba, handclaps, and toy drums, happy hook from beat one, playful break, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-068",
+      "source_id": "FUN-068",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 68,
+      "name": "Cute Pets & Wholesome Humor · 08",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Cute duck-walk groove with soft tuba, ukulele, and bouncy percussion, tiny surprise hit, cheerful repeating riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-069",
+      "source_id": "FUN-069",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 69,
+      "name": "Cute Pets & Wholesome Humor · 09",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Tiny triumphant pet moment with toy fanfare, bells, and goofy snare, bouncy opening, cute twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-070",
+      "source_id": "FUN-070",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 70,
+      "name": "Cute Pets & Wholesome Humor · 10",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Playful cat nap music with muted ukulele, marimba, and comic bass notes, sweet hook, gentle comic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-071",
+      "source_id": "FUN-071",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 71,
+      "name": "Cute Pets & Wholesome Humor · 11",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Funny cooking-with-pets cue with plucked violin and clinking rhythms, instant cute melody, smooth 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-072",
+      "source_id": "FUN-072",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 72,
+      "name": "Cute Pets & Wholesome Humor · 12",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "A charming wobbly-walk beat with kalimba, soft bass, and gentle claps, happy hook from beat one, playful break, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-073",
+      "source_id": "FUN-073",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 73,
+      "name": "Cute Pets & Wholesome Humor · 13",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Bouncy family vlog comedy with toy keys, happy whistles, and light drums, tiny surprise hit, cheerful repeating riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-074",
+      "source_id": "FUN-074",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 74,
+      "name": "Cute Pets & Wholesome Humor · 14",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Cheerful fluffy-animal theme with piccolo, ukulele, and mini brass stabs, bouncy opening, cute twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-075",
+      "source_id": "FUN-075",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 75,
+      "name": "Cute Pets & Wholesome Humor · 15",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "A mischievous kitten groove with plucks, rim clicks, and silly synth chirps, sweet hook, gentle comic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-076",
+      "source_id": "FUN-076",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 76,
+      "name": "Cute Pets & Wholesome Humor · 16",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Sweet baby giggle vibe with gentle piano, glockenspiel, and bouncing bass, instant cute melody, smooth 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-077",
+      "source_id": "FUN-077",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 77,
+      "name": "Cute Pets & Wholesome Humor · 17",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "A tiny pet victory dance with jaunty accordion and hand percussion, happy hook from beat one, playful break, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-078",
+      "source_id": "FUN-078",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 78,
+      "name": "Cute Pets & Wholesome Humor · 18",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Bumbling puppy adventure with ukulele, toy percussion, and playful flute, tiny surprise hit, cheerful repeating riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-079",
+      "source_id": "FUN-079",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 79,
+      "name": "Cute Pets & Wholesome Humor · 19",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Happy blooper montage music with bright mallets, funk bass, and claps, bouncy opening, cute twist at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-080",
+      "source_id": "FUN-080",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 80,
+      "name": "Cute Pets & Wholesome Humor · 20",
+      "category": "Funny / Comedy",
+      "subcategory": "Cute Pets & Wholesome Humor",
+      "styles": "Funny animal reaction cue with tiny tuba, bell dings, and bouncy drums, sweet hook, gentle comic stop and return, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-081",
+      "source_id": "FUN-081",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 81,
+      "name": "Absurd Memes & Digital Comedy · 01",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Absurd internet meme beat with glitchy synths, rubber bass, and random drum breaks, absurd hook on beat one, hard cut, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-082",
+      "source_id": "FUN-082",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 82,
+      "name": "Absurd Memes & Digital Comedy · 02",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Retro video-game comedy with chiptune bleeps, punchy kicks, and fake level-up stings, instant silly motif, glitchy 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-083",
+      "source_id": "FUN-083",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 83,
+      "name": "Absurd Memes & Digital Comedy · 03",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Goofy 8-bit boss battle with tiny brass synths and wildly dramatic drums, false epic buildup, ridiculous payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-084",
+      "source_id": "FUN-084",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 84,
+      "name": "Absurd Memes & Digital Comedy · 04",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Meme zoom-in music with one huge bass hit, silly synth lead, and abrupt silence, sharp meme sting, surprise pause at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-085",
+      "source_id": "FUN-085",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 85,
+      "name": "Absurd Memes & Digital Comedy · 05",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Chaotic kitchen meme groove with distorted toy synths and bouncing claps, chaotic intro, catchy loop-ready riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-086",
+      "source_id": "FUN-086",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 86,
+      "name": "Absurd Memes & Digital Comedy · 06",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Digital clown jazz with glitch stutters, cheap horns, and cartoon bass, absurd hook on beat one, hard cut, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-087",
+      "source_id": "FUN-087",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 87,
+      "name": "Absurd Memes & Digital Comedy · 07",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Weird robot dance with squeaky arpeggios, toy drums, and syncopated bass, instant silly motif, glitchy 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-088",
+      "source_id": "FUN-088",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 88,
+      "name": "Absurd Memes & Digital Comedy · 08",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Ridiculous fake epic music with tiny orchestra hits and a weak drum payoff, false epic buildup, ridiculous payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-089",
+      "source_id": "FUN-089",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 89,
+      "name": "Absurd Memes & Digital Comedy · 09",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Surreal meme lounge with detuned synth bells, dry bass, and awkward pauses, sharp meme sting, surprise pause at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-090",
+      "source_id": "FUN-090",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 90,
+      "name": "Absurd Memes & Digital Comedy · 10",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Hyperactive comic techno with bleepy melodies and abrupt drum cutouts, chaotic intro, catchy loop-ready riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-091",
+      "source_id": "FUN-091",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 91,
+      "name": "Absurd Memes & Digital Comedy · 11",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "A funny NPC walking loop with robotic plucks and a stiff drum machine, absurd hook on beat one, hard cut, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-092",
+      "source_id": "FUN-092",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 92,
+      "name": "Absurd Memes & Digital Comedy · 12",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Meme fail soundtrack with retro synth brass and comically descending notes, instant silly motif, glitchy 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-093",
+      "source_id": "FUN-093",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 93,
+      "name": "Absurd Memes & Digital Comedy · 13",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Glitchy comedy trap with rubbery 808, toy lead, and unusual stop-start rhythm, false epic buildup, ridiculous payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-094",
+      "source_id": "FUN-094",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 94,
+      "name": "Absurd Memes & Digital Comedy · 14",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Chaotic cartoon racing beat with 8-bit arps, boing bass, and snare rolls, sharp meme sting, surprise pause at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-095",
+      "source_id": "FUN-095",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 95,
+      "name": "Absurd Memes & Digital Comedy · 15",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Funny fake commercial music with ultra-cheerful synths and a silly ending, chaotic intro, catchy loop-ready riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-096",
+      "source_id": "FUN-096",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 96,
+      "name": "Absurd Memes & Digital Comedy · 16",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Internet brainrot comedy vibe with squishy synth bass and goofy drum fills, absurd hook on beat one, hard cut, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-097",
+      "source_id": "FUN-097",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 97,
+      "name": "Absurd Memes & Digital Comedy · 17",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "An absurd dramatic reveal with cheap choir-like synth and tiny horn squeak, instant silly motif, glitchy 15s loop, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-098",
+      "source_id": "FUN-098",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 98,
+      "name": "Absurd Memes & Digital Comedy · 18",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Goofy pixel adventure with chiptune marimba and light bouncing bass, false epic buildup, ridiculous payoff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-099",
+      "source_id": "FUN-099",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 99,
+      "name": "Absurd Memes & Digital Comedy · 19",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Comedy reaction beat with offbeat cowbell, floppy synth, and punchy stops, sharp meme sting, surprise pause at 8s, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    },
+    {
+      "id": "studio-FUN-100",
+      "source_id": "FUN-100",
+      "source": "musicfull-gym-comedy-v1",
+      "pack_number": 100,
+      "name": "Absurd Memes & Digital Comedy · 20",
+      "category": "Funny / Comedy",
+      "subcategory": "Absurd Memes & Digital Comedy",
+      "styles": "Strange alien meme disco with rubber synths, claps, and a silly bass hook, chaotic intro, catchy loop-ready riff, instrumental, no vocals.",
+      "tags": [
+        "instrumental",
+        "funny",
+        "comedy",
+        "meme"
+      ],
+      "favorite": false
+    }
+  ]
+}

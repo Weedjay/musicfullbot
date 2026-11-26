@@ -1,0 +1,20 @@
+{
+  "version": "3.0.0",
+  "artifacts": [
+    {
+      "file": "MusicFullBot_Setup_3.0.exe",
+      "bytes": 111292216,
+      "sha256": "7a52b36dcd4ef1fab9ff4bce4b3026fa053916654b5a02da6813db0461a86eef"
+    },
+    {
+      "file": "MusicFullBot_3.0_Fontes_Instalador.zip",
+      "bytes": 8939942,
+      "sha256": "9d196fc2156f4be5f2202414963753d713ddc8e14612f33c2e0f97c13a273aba"
+    },
+    {
+      "file": "VALIDACAO_3.0.txt",
+      "bytes": 4826,
+      "sha256": "8befe845fdc02d4fdf253b45d8e4da72ae91d0ebefe3f064fe122051744b3b10"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+[
+  {
+    "id": "basketball",
+    "file": "category_basketball_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An orange basketball on an outdoor urban basketball court at blue hour, hoop and softly lit city behind, subtle orange highlights, energetic streetball atmosphere.",
+    "project_path": "assets/premium/category_basketball_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-1b1696ef-ea67-41e3-8bd1-b6e7daf36949.png",
+    "sha256": "71c9affd634e2f2c2b4af9df501549252d6a8d6fd5fe0c4dc8f4e4d0e15a83b5",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "drill",
+    "file": "category_drill_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. Rainy London street at night, train arches, a hooded figure seen from behind under one cyan streetlight, restrained red accent, moody cinematic drill music atmosphere.",
+    "project_path": "assets/premium/category_drill_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-10fbd399-7f95-4f81-bb2e-71ecdb9022da.png",
+    "sha256": "731f36c3b96ed497e241899a83a81186671cb0bfb97620593c8357091858ecd1",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "nfl",
+    "file": "category_american_football_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An American football and a plain helmet in the foreground on a stadium field, dramatic blue floodlights and distant packed stands, strong sporting focus, no team emblems.",
+    "project_path": "assets/premium/category_american_football_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-6cb44d0b-a334-4601-b0a1-50984230ee38.png",
+    "sha256": "3bf06c027d8ec37725016ccad1b3e07cb8066b3cac16366e129807d58af1ed92",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "football",
+    "file": "category_football_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A classic black-and-white soccer ball on emerald grass beside a stadium touchline, dramatic evening lights and goal in the background, vivid emerald and cyan atmosphere.",
+    "project_path": "assets/premium/category_football_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-f297c46d-cb2d-41cd-82dc-b309f655e64d.png",
+    "sha256": "01dc8b3cc99be3db28e1d37fe594130f9829e72fdc47dd01e28ca6248886ce1a",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "western",
+    "file": "category_western_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A lone western cowboy silhouette on horseback crossing a red-rock desert at sunset, distant saloon and mesas, warm amber light balanced with deep indigo shadows, cinematic western music atmosphere.",
+    "project_path": "assets/premium/category_western_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-30e84ab3-251e-4f18-af3c-6fa99901f6be.png",
+    "sha256": "4f1318fe70620b2beda130d50681601d0c13adc42ed3bff3a442862a08a4ec36",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "soul",
+    "file": "category_soul_jazz_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An elegant brass saxophone resting beside a Rhodes electric piano in an intimate late-night jazz club, warm amber practical lights, deep blue shadows, sophisticated soulful atmosphere.",
+    "project_path": "assets/premium/category_soul_jazz_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-36a4b6ea-9ddb-49bc-8734-d7e732647494.png",
+    "sha256": "a65c917bc8faf8661752930c0aaaf0457cf0b3dc8c5fb20da327d02fe129e1bf",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "miami",
+    "file": "category_miami_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. Original cinematic Miami night-drive scene: a sleek unbranded sports car on a neon-lit coastal boulevard with palm trees and art-deco buildings, magenta sunset and turquoise reflections, stylish open-world action atmosphere, no game logos or existing characters.",
+    "project_path": "assets/premium/category_miami_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-28eff417-3894-43d1-a520-07b7fe987e8a.png",
+    "sha256": "c7fe8efe05fd00a22207a9b90bb8f1b2c08f931f536c8c02da9686be9e753b90",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "relax",
+    "file": "category_relax_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A serene lake reflecting forested mountains at blue-hour sunrise, gentle mist, one smooth stone and soft ripples in the foreground, refined calming ambient music atmosphere, natural teal and pale gold.",
+    "project_path": "assets/premium/category_relax_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-a431f278-b581-49ad-8d12-0487cc689e21.png",
+    "sha256": "551bc9023a4b051b2c172bc20334061cdfa4b23224022e1c89a6fd0e431f7199",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "frequency",
+    "file": "category_frequency_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A luminous cyan and violet circular sound resonance above still dark water, fine concentric ripples and a graceful flowing sine-wave ribbon, elegant abstract ambient music concept, organic light rather than scientific labels, no numbers or text.",
+    "project_path": "assets/premium/category_frequency_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-031f500d-5d4f-4594-b5a9-cb8e78ccd1d1.png",
+    "sha256": "df7a8f4aeaef5b48ff5a2c387f528f3584b464394dab914b24ee6935d12b1fdd",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "yoga",
+    "file": "category_yoga_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A simple yoga mat and a tranquil person in a balanced seated pose on a wooden terrace facing a misty sunrise valley, small green plant, lavender and warm peach light, elegant wellness editorial composition.",
+    "project_path": "assets/premium/category_yoga_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-a15b30e3-93fe-442e-a30d-3185b2fd3376.png",
+    "sha256": "dfae2872f02f81aca1c1cc64bc377888cce5b71dacdc862ef1f7d5e447df2fae",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "meditation",
+    "file": "category_meditation_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A single softly glowing lotus above still water in a quiet twilight garden, distant mountains and gentle mist, indigo and violet with delicate cyan reflections, spacious meditative atmosphere.",
+    "project_path": "assets/premium/category_meditation_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-352a1ec1-a62e-4eae-8882-dbb5dd8eb6cd.png",
+    "sha256": "eb6f13185c6a36e120313101a4dba81fa368078c55ba61b91a2ddb64fbf2b12b",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "jesus",
+    "file": "category_jesus_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A simple wooden cross on a quiet hillside at golden sunrise with an open Bible on a stone in the foreground, soft rays through clouds, peaceful reverent Christian worship atmosphere, warm gold and deep blue, no readable writing.",
+    "project_path": "assets/premium/category_jesus_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-81f20b90-1899-4bf0-a481-c6ffffa18ce5.png",
+    "sha256": "7eb5f6b8e896165613071ce1f3aab1349d84ca875cc1147e2f53683278f3a2f2",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "lofi",
+    "file": "category_lofi_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A cozy music-study corner with a wooden desk, headphones, a small lamp and a cup beside a rain-streaked window overlooking a sunset city skyline, warm amber interior and calm blue shadows.",
+    "project_path": "assets/premium/category_lofi_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-c0834845-72c1-42a0-92b7-8f7b7b912aac.png",
+    "sha256": "ef321369eb5efebd8c9d78b68f5f1892cbf8c7481aa30873a06b949bb144a186",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "christmas",
+    "file": "category_natal_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An inviting wooden cabin in a snowy pine forest at twilight, warmly glowing windows, a decorated Christmas tree and gentle snowfall, warm gold accents against deep blue winter scenery.",
+    "project_path": "assets/premium/category_natal_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-e32b54f4-f6e3-4826-96b5-9e5f783353cd.png",
+    "sha256": "9347715aa36f1ac609d64ca92ad3f9d817671219f9bf9c9615260c80d46b5569",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "newyear",
+    "file": "category_ano_novo_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A vivid but elegant New Year fireworks display over a coastal city skyline at midnight, reflections on dark water, cyan, violet and restrained warm gold bursts, festive instrumental atmosphere.",
+    "project_path": "assets/premium/category_ano_novo_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-89e6b579-e6cb-463e-b0a3-d44e81d33783.png",
+    "sha256": "ea1aa437ea053e17ad27040aa973e637e8006f3ce8e4b9a25e120adf852da8a1",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "halloween",
+    "file": "category_halloween_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. One vivid carved jack-o-lantern on a mossy forest path at night, warm candle glow, twisted trees and subtle blue mist, charming cinematic Halloween atmosphere without gore.",
+    "project_path": "assets/premium/category_halloween_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-4dd30091-546d-4ea4-8c66-2a545e366e0d.png",
+    "sha256": "0f51680903df6a772c6d399a7312c9614dafebe843d6fc6b7f3ae645c8f77a78",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "valentine",
+    "file": "category_namorados_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. Two small romantic adult silhouettes holding hands on a quiet waterfront at sunset, soft rose light, distant city, subtle heart-shaped bokeh, tasteful warm romantic music atmosphere.",
+    "project_path": "assets/premium/category_namorados_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-9321ffe8-f2cf-4848-b884-2e810c7fd8ed.png",
+    "sha256": "f6f5375206494838fa48bfc342ca013ee4407acb924bef796c07b7c79884e365",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": false
+  },
+  {
+    "id": "synthwave",
+    "file": "category_synthwave_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An elegant vintage analog synthesizer keyboard in the foreground, glowing magenta sunset and dark palm silhouettes beyond a retro-futuristic horizon, cyan grid reflections, atmospheric 1980s synthwave music.",
+    "project_path": "assets/premium/category_synthwave_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-166198d1-394a-4fca-bb76-28289c0ff511.png",
+    "sha256": "c6c4d4852b4e864aba3b8fba514984795ba98e072b52c3c601df5ff39e49edcc",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "trap",
+    "file": "category_trap_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A dramatic dark grand piano and a powerful studio bass speaker in a moody urban recording room, cyan and restrained red edge light, rainy city lights through the window, hard piano trap music atmosphere.",
+    "project_path": "assets/premium/category_trap_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-f512da72-9319-4f43-b59f-0631f889125f.png",
+    "sha256": "c13b5640dbcd4c9bb8f0a053173140d69612f5b0726c9c3326bbe8cfe02bdd47",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "phonk",
+    "file": "category_phonk_v2.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. An unbranded Japanese-style sports coupe drifting around a wet urban night corner, a dynamic side angle, tire mist and violet/cyan neon reflections, bold energetic phonk music atmosphere.",
+    "project_path": "assets/premium/category_phonk_v2.png",
+    "mode": "built-in image_gen",
+    "source_file": "exec-66d5a678-cb2e-45c4-b09a-fa00bf8cd774.png",
+    "sha256": "ba69a91e395467a3b98fb086268dc1191d204f114f67863df3f9e0eaac431b45",
+    "dimensions": [
+      640,
+      360
+    ],
+    "active": true
+  },
+  {
+    "id": "gym",
+    "file": "category_gym_v1.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail for MusicFull Bot. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A heavy black dumbbell and kettlebell on the rubber floor of a modern dark gym, strong athletic energy, dramatic cyan lighting, subtle warm orange highlights, soft out-of-focus weight rack behind. The weights are the large clear central subject; no people.",
+    "project_path": "assets/premium/category_gym_v1.png",
+    "mode": "built-in image_gen",
+    "dimensions": [
+      640,
+      360
+    ],
+    "source_file": "exec-98db21a0-8f3c-4773-b87c-0e4f99cd59c3.png",
+    "sha256": "9d185adf13dee98f2fde22be8de8cae7988e42d411a2544347306ce80bbd80ae",
+    "active": true
+  },
+  {
+    "id": "comedy",
+    "file": "category_comedy_v1.png",
+    "prompt": "Use case: stylized-concept. Asset type: premium desktop music-category thumbnail for MusicFull Bot. Create ONE original landscape illustration, 16:9, cinematic editorial digital painting with clean shapes, rich midnight navy shadows, restrained cyan and violet rim light, one immediately recognizable centered subject readable at 60px. Polished, tasteful, uncluttered, edge-to-edge artwork. No text, letters, numbers, logos, watermark, UI, borders, collage, or multiple panels. A cheerful golden theater comedy mask with a broad friendly smile beside a small colorful toy piano, playful rhythmic curved accents in cyan and violet light, whimsical musical comedy mood, premium clean stylized rendering. Clearly joyful, funny and welcoming, no sinister or horror feeling.",
+    "project_path": "assets/premium/category_comedy_v1.png",
+    "mode": "built-in image_gen",
+    "dimensions": [
+      640,
+      360
+    ],
+    "source_file": "exec-3a2fd77e-f610-4c28-982d-fb29c2cc39c8.png",
+    "sha256": "93e23199d468203e1316b8ff863f5de370adce3daf6cf78d2939249aa5c209d6",
+    "active": true
+  }
+]

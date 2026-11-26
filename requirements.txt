@@ -1,0 +1,7 @@
+customtkinter>=5.2.2,<6
+playwright>=1.64,<2
+Pillow>=11,<13
+imageio-ffmpeg>=0.6,<1
+pyinstaller>=6.12,<7
+pywebview==6.2.1
+pythonnet==3.2.1; sys_platform == "win32"

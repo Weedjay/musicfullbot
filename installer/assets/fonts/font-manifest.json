@@ -1,0 +1,40 @@
+{
+  "source": "installer/assets/fonts/Manrope-Variable.ttf",
+  "source_sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6",
+  "license": "OFL.txt",
+  "build_tools": {
+    "fonttools": "4.68.0",
+    "brotli": "1.2.1",
+    "location": ".tools/font-build (development only)"
+  },
+  "fonts": [
+    {
+      "file": "Manrope-Regular.ttf",
+      "family": "Manrope",
+      "subfamily": "Regular",
+      "typographic_family": null,
+      "weight": 400,
+      "bytes": 97436,
+      "sha256": "907d01c10ec73af75a5e9d2d85bd6c85a162786536db506244a666a2f06ccfeb"
+    },
+    {
+      "file": "Manrope-SemiBold.ttf",
+      "family": "Manrope SemiBold",
+      "subfamily": "Regular",
+      "typographic_family": "Manrope",
+      "weight": 600,
+      "bytes": 97584,
+      "sha256": "6df061b40547bc8cb9a531960ba50e05d942222efba2113408584f74c584fbf7"
+    },
+    {
+      "file": "Manrope-Bold.ttf",
+      "family": "Manrope",
+      "subfamily": "Bold",
+      "typographic_family": null,
+      "weight": 700,
+      "bytes": 97424,
+      "sha256": "b29e4b401bd9c169e4eca6d38a273dda9c87418c6e98fe26d0fb97eb74eb6cc5"
+    }
+  ],
+  "upstream_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/Manrope%5Bwght%5D.ttf"
+}

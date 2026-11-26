@@ -1,0 +1,75 @@
+MusicFull Bot 3.0 — validação do instalador
+Data: 15/11/2026
+Versão do aplicativo/pacote: 3.0.0
+
+Entrega
+MusicFullBot_Setup_3.0.exe: interface própria CustomTkinter com três etapas,
+integrada ao Inno Setup. Aplicativo interno em PyInstaller onedir. O usuário
+não precisa executar Python ou BAT. O navegador permanece sendo Brave externo.
+
+Pastas
+- Padrão novo: C:\MusicFull Bot, usando a unidade do Windows.
+- Se o padrão intocado não permitir gravação, usa LOCALAPPDATA\Programs\MusicFull Bot,
+  informa o destino e mantém execução sem pedir privilégios de administrador.
+- Destino de instalação registrado e pasta escolhida explicitamente são preservados.
+- A instalação cria a pasta Documentos atual do Windows\MusicFull Bot\songs,
+  inclusive quando Documentos está redirecionado para OneDrive.
+- O campo de músicas usa songs apenas quando ainda não existe um destino salvo.
+  A pessoa pode criar subpastas de estilos e selecioná-las em Escolher pasta.
+- Histórico, configurações, biblioteca pessoal, logs e perfil ficam em
+  LOCALAPPDATA\MusicFull Bot. O pacote distribuído não contém esses dados.
+
+Verificado neste computador: Windows 10, build 19045, 64 bits
+- 261 testes globais passaram; últimas alterações do engine passaram também
+  em 45 testes direcionados, e o controller visual em 8 testes.
+- Auditoria do aplicativo: 1.311 arquivos, incluindo Python 3.12, Tcl/Tk,
+  Playwright/Node, FFmpeg, imagens e bancos de prompts; zero entradas pessoais.
+- Aplicativo instalado abre de outra pasta, sem Python no PATH, e carrega
+  2.100 prompts/21 categorias, imagens, diagnóstico e FFmpeg.
+- Atalhos reais de área de trabalho e menu Iniciar: alvo/CWD/ícone verificados;
+  cópias diagnósticas dos dois .lnk abriram e fecharam o aplicativo corretamente.
+- Brave abriu e fechou about:blank com perfil temporário pelo driver empacotado.
+  Nenhuma geração, login ou crédito Musicful foi utilizado.
+- Atualização de pacote-fixture 2.9.9 para 3.0.0, com uma entrada e dois atalhos.
+  A fixture usa o aplicativo atual para exercitar a versão do pacote;
+  não representa uma versão histórica distribuída.
+- Bloqueio de atualização com aplicativo aberto e de mudança de destino.
+- Cancelamento antecipado sem criar aplicativo, Documentos ou registro.
+- Cancelamento durante instalação nova e atualização; pacote novo removido,
+  arquivos/registro/atalhos anteriores restaurados, inclusive bytes alterados
+  de uma licença de teste. Arquivo exclusivo novo removido.
+- Desinstalação preservou músicas em Documentos\MusicFull Bot\songs, histórico
+  de teste e arquivos não pertencentes ao pacote dentro da pasta instalada.
+- Interface: três etapas com dimensões idênticas e controles visíveis nas
+  escalas solicitadas 100/125/150%. O Windows permaneceu em DPI 125%; as escalas
+  maiores foram ajustadas automaticamente para caber na área útil.
+
+Cancelamento
+O backend oculto do Inno não aceita o clique de Cancelar como um wizard visível.
+A interface aguarda a operação atual e desfaz o pacote pelo desinstalador nativo;
+em atualização, restaura a cópia verificada da instalação anterior. Mostra o
+cancelamento concluído somente após confirmar a reversão. Não mata processos.
+Os logs e checkpoints de recuperação permanecem disponíveis no usuário.
+
+Última conferência do Setup compilado: APROVADA.
+O próprio MusicFullBot_Setup_3.0.exe passou nas três escalas, iniciou o engine
+nativo isolado e abriu o aplicativo instalado pelo mesmo helper usado em Concluir.
+O aplicativo abriu/fechou, carregou os 2.100 prompts e validou o FFmpeg; os processos
+saíram com código 0, stderr vazio e o desinstalador limpou o registro de QA.
+Nome: MusicFullBot_Setup_3.0.exe — 111.292.216 bytes.
+SHA-256: 7a52b36dcd4ef1fab9ff4bce4b3026fa053916654b5a02da6813db0461a86eef
+
+Limites da validação
+- Não foi disponibilizada uma máquina virtual limpa sem Python nem Windows 11.
+  A remoção do Python do PATH é um teste de isolamento, não equivale a uma VM limpa.
+- Capturas pelo helper Windows falharam; foram conferidos geometria, controles,
+  callbacks e recursos, mas não houve comparação final por pixels com a referência.
+- A interface usa a composição, cores, marca e ondas da referência. A tela branca
+  vista durante a depuração era do backend de QA, não do instalador visual final.
+- Não existe certificado Authenticode próprio configurado para esta entrega.
+- Desligamento forçado, falha de disco ou encerramento pelo Gerenciador de Tarefas
+  não equivalem ao cancelamento cooperativo; podem exigir recuperação pelos logs.
+
+Build e próximas versões: installer/build/README.md.
+Contrato técnico e fontes oficiais: installer/engine/CONTRACT.md.
+Relatórios locais completos: installer/build-output e .test-data/installer-3.0.

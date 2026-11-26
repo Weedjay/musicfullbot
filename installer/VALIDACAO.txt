@@ -1,0 +1,76 @@
+MusicFull Bot 3.1 — validação final APROVADA
+Data: 23/11/2026
+Versão: 3.1.0 / build 2026.11.23-studio.1
+
+ARTEFATO FINAL
+Arquivo: dist/MusicFullBot_Setup_3.1.exe
+Tamanho: 114492917 bytes
+SHA-256: 3613bd0de928dcb9679634c0e3950225e7a71c2ef6c23d0649f87d2f878aabbe
+App onedir: installer/build-output/app/MusicFullBot-Rapido/MusicFullBot.exe
+Payload: 1393 arquivos, 263234718 bytes
+Fingerprint: 1ed59022c012d51636c9d473a0c090ab4b958a7e3bd978c81326ae45da8529e7
+O MusicFullBot.exe solto em dist é histórico; a entrada de instalação é o Setup 3.1.
+
+APLICATIVO COMPILADO — APROVADO
+- CWD diferente, Python removido do PATH, dados temporários; exit 0 e stdout/stderr vazios.
+- Intro com PNG verde natural 256 px: imagem carregada e interface principal liberada.
+- Tema claro inicial, escolhas de tema salvas preservadas, Manrope variável 200–800.
+- Ondas/gradientes, ícone nativo verde RGB [105,241,20], seis páginas e dois cards Brave/Chrome.
+- Prompt manual, modal da biblioteca, maximizar/restaurar, exportação de diagnóstico e FFmpeg.
+- Limpar histórico pela UI e confirmação: registros removidos, WAV e recibos idênticos.
+  Esse teste usou apenas dados temporários; o histórico real do usuário não foi limpo.
+- Catálogo 2100 prompts / 21 categorias, máximo 170 caracteres; nenhuma geração no Musicful.
+- Nesta execução: UI pronta 2,6199 s; self-test interno 5,7704 s; processo 8,05 s.
+- Driver Playwright empacotado + Brave temporário about:blank: aprovado em 2,417 s.
+
+SETUP FINAL COMPILADO — APROVADO
+- Interface branco/neon verde, Manrope privada, escalas 100%, 125% e 150%.
+- Arraste por SetWindowPos preservou dimensões; callbacks e fechamento sem erro.
+- Engine QA separado instalou o payload final; ação Concluir abriu e fechou o App final.
+- Filho confirmou intro, ícone, fonte, histórico, páginas, temas e recursos reais.
+- Registro QA removido ao encerrar; nenhum registro de produção foi usado.
+
+INSTALAÇÃO NATIVA E PRESERVAÇÃO
+- Ciclo completo com pacote-fixture anterior 3.0 e atualização gerenciada para 3.1.
+- Atalhos literais desktop/menu Iniciar, runtime e FFmpeg instalados aprovados.
+- Bloqueio com app aberto, cancelamento de atualização e restauração exata aprovados.
+- Nova tentativa, bloqueio de relocação, desinstalação e cancelamento inicial aprovados.
+- Músicas, subpastas songs e dados fixture pessoais preservados; registro QA final ausente.
+- A rotina nativa/recuperação foi validada antes dos ajustes visuais finais. O wrapper final
+  repetiu instalação e abertura do payload final; não se afirma uma nova execução de cada
+  caso de cancelamento em todas as iterações meramente visuais.
+
+TESTES COMPLEMENTARES
+- Suíte registrada: 313 testes em 91,828 s; QA responsiva web: 72 verificações.
+- Intro: quatro cenários normais/reduced-motion/temas e três falhas/retry exercitados.
+- Falta de WebView2/.NET: detector somente leitura bloqueia com mensagem/link oficial;
+  não instala componentes do sistema automaticamente.
+- Ícones App/Setup: dez resoluções ICO 16/20/24/32/40/48/64/96/128/256 conferidas.
+
+LIMITES
+- Captura automática de janela falhou; não se alega aprovação por screenshot do Windows.
+  DOM/WebView2 e controles nativos verificaram recursos, fonte, páginas e ações descritos.
+- Um harness antigo criava TEMP longo: perfil 248 e subpasta Default 266 caracteres.
+  O mesmo app instalado passou diretamente. Apenas o harness foi corrigido para TEMP
+  curto descartável, e ambos os atalhos passaram sem alterar os arquivos originais.
+- Não houve login, geração paga ou consumo de créditos no Musicful nesta rodada.
+- Os testes são da máquina Windows disponível; não representam VM limpa ou outra edição.
+- Não há certificado Authenticode próprio aplicado ao app/setup.
+
+REQUISITOS E DADOS
+Windows x64, Microsoft Edge WebView2 Runtime Evergreen e .NET Framework 4.8+.
+Para gerar músicas, Brave ou Google Chrome instalado, internet e conta/créditos próprios.
+Configurações/perfis permanecem em LOCALAPPDATA/MusicFull Bot, separados da instalação.
+A pasta padrão de áudio é Documentos/MusicFull Bot/songs; destino salvo é preservado.
+Os artefatos 3.0 e backups versionados permanecem disponíveis sem substituir dados.
+
+FONTES
+MusicFullBot_3.1_Fontes_Instalador.zip: fontes congeladas com manifesto SHA-256 interno.
+O hash e tamanho do ZIP são publicados no relatório externo source-package-report.json
+após geração; não se insere o hash do próprio ZIP em um arquivo que ele contém.
+
+EVIDÊNCIAS LOCAIS
+.test-data/studio-frozen-release-checks.json
+.test-data/installer-3.1/frozen-c44fd1c33a1f41a4abf72ae31bbc9dfc/report.json
+.test-data/installer-3.1/2a81c5f6345b49babdd1ff5bc313876a/report.json
+installer/build-output/build-report.json e app-inventory.json

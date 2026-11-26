@@ -1,0 +1,51 @@
+VALIDAÇÃO — MUSICFULL BOT 3.2.0-TESTE
+Build: 2026.11.24-integrado.1
+Data: 24/11/2026
+
+RESULTADO
+Versão experimental pronta para teste local pelo BAT/Python.
+O Setup 3.1 e o aplicativo instalado permanecem preservados.
+
+VERIFICAÇÕES CONCLUÍDAS
+- 57 testes automatizados: todos passaram, sem testes ignorados (11,385 s).
+- Frontend compartilhado: 7 páginas x 6 tamanhos x 2 temas = 84 combinações,
+  sem overflow horizontal ou erros JavaScript no teste responsivo.
+- Janela WebView2 real: abertura em 2,731 s; 21 categorias, 2.100 prompts,
+  fontes/imagens/intro, temas persistidos, prompt manual, diálogo de adição,
+  maximizar/restaurar, limpar histórico preservando áudio e recibos, exportação
+  de diagnóstico e encerramento do worker passaram.
+- Site oficial Musicful carregou em WebView2 filho da mesma janela, com
+  perfil temporário exclusivo. Nenhuma ponte Python exposta ao site.
+- Área do site: bounds físicos correspondem à área CSS, com erro zero
+  nos quatro campos no teste público em escala Windows 125%.
+- Fixture local mediu o método de produção em zoom 100% e 125%; erro zero
+  frente aos pixels da captura nativa do marcador de referência.
+- MP3 locais por link e blob baixados pelo controle nativo: bytes exatos,
+  validação real com FFmpeg e cancelamento ativo liberando temporários.
+- Formulário público de login inspecionado sem preencher dados. O envio
+  opcional foi testado com objetos de teste, sem autenticação externa.
+- Credenciais não passam pelo cache de ações, persistência ou diagnóstico;
+  alteração de URL/formulário durante preenchimento interrompe o envio.
+- Reuso do CDP e liberação de drivers após erro passaram.
+- BAT real abriu pythonw e a interface 3.2.0-teste foi confirmada na janela
+  Windows, separada da instância instalada 3.1.
+- Comparação dos 130 arquivos de origem estáveis com o manifesto inicial:
+  nenhuma alteração.
+
+LIMITES DO TESTE
+Não houve login em conta real, criação de músicas, gasto de créditos ou
+download de músicas de uma conta Musicful nesta validação. Essa etapa deve
+ser feita pelo usuário na versão experimental antes de promover a mudança.
+O motor de geração, identificação dos lotes e gravação numerada foi mantido;
+o novo caminho de download nativo é o que precisa desse teste autenticado.
+O site pode apresentar verificações próprias; o aplicativo não as contorna.
+
+RELATÓRIOS
+.test-data/trial-desktop-smoke.json
+.test-data/public-guest-probe.json
+.test-data/embedded-spike.json
+.test-data/dpi-spike/report.json
+
+SETUP ESTÁVEL PRESERVADO
+dist/MusicFullBot_Setup_3.1.exe
+SHA256: 3613bd0de928dcb9679634c0e3950225e7a71c2ef6c23d0649f87d2f878aabbe

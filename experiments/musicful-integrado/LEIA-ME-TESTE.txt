@@ -1,0 +1,48 @@
+MUSICFULL BOT — TESTE DO MUSICFUL INTEGRADO
+Versão experimental 3.2.0-teste. Desenvolvedor: Sebastian Freitas.
+
+COMO ABRIR
+Na pasta principal do projeto, dê dois cliques em TESTAR_MUSICFUL_INTEGRADO.bat.
+Ou abra ABRIR_TESTE_INTEGRADO.bat nesta pasta.
+Também é possível executar abrir_teste.py com o Python da .venv-local do projeto.
+O teste usa o mesmo Python e as dependências já instaladas neste computador.
+Não é um novo Setup nem um pacote portátil para enviar a outro computador.
+
+COMO TESTAR
+1. Abra a seção Musicful, marcada como TESTE, no menu lateral.
+2. Clique em Abrir Musicful. O site original aparece DENTRO da janela.
+3. Entre na sua conta pelo próprio site ou abra Entrar com e-mail.
+   Esse campo envia uma tentativa de entrada ao formulário oficial.
+   Sua senha não é salva pelo MusicFull Bot nem incluída nos diagnósticos.
+   Se o site pedir alguma verificação, conclua-a diretamente nessa área.
+4. Se estiver na página de conta após entrar, clique em Abrir Musicful
+   para voltar ao editor, mantendo a sessão.
+5. Clique em Voltar à criação. Escolha prompt, quantidade e pasta.
+6. Clique em Iniciar criação. Simple e Instrumental são conferidos antes
+   de criar músicas. O processo e os MP3 continuam usando o motor atual.
+   Você pode acompanhar o site na seção Musicful enquanto o robô trabalha.
+7. Consulte Histórico e Logs e diagnóstico se precisar conferir o resultado.
+
+DADOS E VERSÃO ESTÁVEL
+Os dados e a sessão deste teste ficam em dados-teste, dentro desta pasta.
+Não copiamos o seu login, histórico ou perfil do navegador já instalado.
+Faça o primeiro login nesta versão; a sessão do site é mantida no perfil
+local exclusivo do teste. O preenchimento automático de senhas está desligado.
+Sua biblioteca padrão contém as mesmas 21 categorias e 2.100 prompts.
+A pasta das músicas é a que você escolher na tela de criação.
+Brave e Chrome seguem disponíveis em Configurações como alternativas.
+
+O programa instalado, seus dados atuais e o Setup 3.1 não foram substituídos.
+Para voltar à versão estável, feche este teste e use seu atalho habitual.
+Não há migração definitiva nesta etapa.
+
+PRÉVIA NO CODEX
+A aba de prévia usa os mesmos HTML, CSS, fontes e componentes do teste.
+O navegador da prévia mostra os controles, mas não incorpora o site remoto.
+A área nativa original do Musicful funciona na janela Windows experimental.
+
+VALIDAÇÃO
+Foram usados dados e perfis temporários nas verificações automáticas.
+Não entramos na sua conta nem criamos músicas ou gastamos seus créditos.
+O teste final de autenticação e geração com sua conta deve ser feito por você.
+Os relatórios técnicos ficam em .test-data nesta pasta.

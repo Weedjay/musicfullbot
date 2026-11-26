@@ -1,0 +1,51 @@
+{
+  "label": "Validated App4 neon and native logic before history-clear/installer redesign",
+  "version": "3.1.0",
+  "files": [
+    {
+      "path": "dist/MusicFullBot_Setup_3.1.exe",
+      "bytes": 114056467,
+      "sha256": "cb943c663485d59dd241c133f94ea6637fb0f6c12d1b57d6d2c66e73865b10d5"
+    },
+    {
+      "path": "installer/build-output/setup-engine.exe",
+      "bytes": 93033361,
+      "sha256": "fca209352acaf8240e39e21faf76abf80aa1cd6f2b631481af9506165fe38c08"
+    },
+    {
+      "path": "installer/build-output/setup-engine-qa-3.1-final.exe",
+      "bytes": 93033398,
+      "sha256": "4ef266f3a9134baf9d5e152950c30e7ddf88c7a87af6d3179eafbd7cb581e0e1"
+    },
+    {
+      "path": "installer/build-output/build-report.json",
+      "bytes": 4137,
+      "sha256": "d99b656254a5f6bf2316359f9b189deef280d92b4913dcdc0e216a6d8d8081c4"
+    },
+    {
+      "path": "installer/build-output/app-inventory.json",
+      "bytes": 272040,
+      "sha256": "833b5fbf9aef4c60709b5825cf7ce673fc484bf1f989b6b154e5973a2b072126"
+    },
+    {
+      "path": "installer/build-output/engine-manifest.json",
+      "bytes": 935,
+      "sha256": "1c657bc98e4644099e8c1001817bec99f601509eb89ca2282496dde9ff304b76"
+    },
+    {
+      "path": ".test-data/studio-frozen-release-checks.json",
+      "bytes": 2160,
+      "sha256": "1e2ee4dd2713f84032035f43754b12c770f4cdb8121f4e4f901ce8eaf32d5660"
+    },
+    {
+      "path": ".test-data/installer-3.1/2a81c5f6345b49babdd1ff5bc313876a/report.json",
+      "bytes": 24869,
+      "sha256": "7d35ea499ef68d12f8d33d2a44e52665dd18cc54de089387cfd94e4293660623"
+    },
+    {
+      "path": ".test-data/installer-3.1/frozen-2689575c61cc4ac8aaf4a2d141e3cc5f/report.json",
+      "bytes": 9877,
+      "sha256": "f1f928f0a746a52df7d6df4c2020faafc36eb20e82cb13813f405f84d569ab5f"
+    }
+  ]
+}
